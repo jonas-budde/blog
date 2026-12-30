@@ -1,7 +1,6 @@
 ---
 date: 2026-12-30
 showTableOfContents: true
-draft: true
 title: "How Fast Does AKS Node Auto-Repair Really Fix a Broken Node?"
 description: "I broke the kubelet on AKS nodes and timed node auto-repair: detection, reboot, reimage and what the preview remediator-config changes. All numbers measured, OpenTofu with AVM included."
 tags: ["Azure", "AKS", "Azure Kubernetes Service", "Node Auto-Repair", "Resilience", "AVM", "OpenTofu", "Terraform"]
